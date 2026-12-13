@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2025-12-27",
+  "lastUpdated": "2026-12-13",
   "description": "Official registry of popular Claude Code plugin marketplaces",
   "marketplaces": [
     {
@@ -98,6 +98,14 @@
       "description": "Persistent memory compression system for Claude Code with context preservation across sessions",
       "pluginCount": 1,
       "tags": ["memory", "context", "persistence", "productivity"]
+    },
+    {
+      "name": "lead-scorer",
+      "displayName": "Lead Scorer",
+      "repo": "https://github.com/nymphar-ai/lead-scorer-plugin",
+      "description": "One Claude Code plugin with 32 skills and the OAuth MCP connector for B2B marketing and sales",
+      "pluginCount": 1,
+      "tags": ["productivity", "marketing", "mcp", "skills"]
     }
   ]
 }

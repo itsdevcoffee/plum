@@ -67,6 +67,10 @@ Plum works with any Claude Code marketplace. Here are some popular ones to get s
 <td><a href="https://github.com/thedotmack/claude-mem">claude-mem</a></td>
 <td>Persistent memory compression system for Claude Code with context preservation across sessions. Enables Claude to maintain project knowledge continuity through automatic tool observation capture and semantic summaries.</td>
 </tr>
+<tr>
+<td><a href="https://github.com/nymphar-ai/lead-scorer-plugin">lead-scorer</a></td>
+<td>Official Lead Scorer marketplace with <strong>1 plugin</strong>, 32 skills, and the OAuth MCP connector for market monitoring, approved LinkedIn scheduling, prospect scoring, and opportunity tracking.</td>
+</tr>
 </table>
 
 **Have a marketplace?** Submit a PR to add it to this list! We welcome all Claude Code plugin marketplaces.
