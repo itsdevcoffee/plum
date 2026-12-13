@@ -67,6 +67,10 @@ Plum works with any Claude Code marketplace. Here are some popular ones to get s
 <td><a href="https://github.com/thedotmack/claude-mem">claude-mem</a></td>
 <td>Persistent memory compression system for Claude Code with context preservation across sessions. Enables Claude to maintain project knowledge continuity through automatic tool observation capture and semantic summaries.</td>
 </tr>
+<tr>
+<td><a href="https://github.com/AISoltani/humanizer-omni">humanizer-omni</a></td>
+<td>Writing marketplace with <strong>1 plugin</strong> that rewrites AI-sounding text so it reads like a person wrote it, without changing any name, number or citation. Detects the genre (academic, email, social, technical) and 13 languages on its own, and adds a local MCP server and a fact check on every rewrite.</td>
+</tr>
 </table>
 
 **Have a marketplace?** Submit a PR to add it to this list! We welcome all Claude Code plugin marketplaces.

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2025-12-27",
+  "lastUpdated": "2026-12-13",
   "description": "Official registry of popular Claude Code plugin marketplaces",
   "marketplaces": [
     {
@@ -98,6 +98,14 @@
       "description": "Persistent memory compression system for Claude Code with context preservation across sessions",
       "pluginCount": 1,
       "tags": ["memory", "context", "persistence", "productivity"]
+    },
+    {
+      "name": "humanizer-omni",
+      "displayName": "Humanizer Omni",
+      "repo": "https://github.com/AISoltani/humanizer-omni",
+      "description": "Rewrites AI-sounding text so it reads like a person wrote it, without changing any name, number or citation",
+      "pluginCount": 1,
+      "tags": ["writing", "editing", "multilingual", "mcp", "productivity"]
     }
   ]
 }
